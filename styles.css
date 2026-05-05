@@ -1,0 +1,230 @@
+body, html{
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #000000 0%, #2a2929 99%, #131313 100%);
+}
+
+nav {
+    background-color: black;
+    padding: 1px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+     z-index: 2000;
+}
+
+.logo a {
+    font-weight: bold;
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: white;
+    text-transform: none;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: right;
+    gap: 20px;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover{
+    opacity: 0.8;
+}
+
+nav a:active{
+    background-color: gray;
+}
+
+
+.section {
+    transition: all 0.8s ease;
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(50px);
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#about {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+    background: #fff;         
+    padding: 40px;
+    background: linear-gradient(to right, #000000 0%, #2a2929 99%, #131313 100%);
+}
+
+#about p {
+    text-align: justify;
+}
+
+.profileContainer {
+    position: absolute;   /* or relative depending on layout */
+    right: 250px;          /* pushes it to the right */
+    top: 150px;           /* adjust vertically */
+}
+
+#profileImage {
+    width: 200px;         /* set size */
+    height: 200px;
+    border-radius: 50%;   /* makes it a circle */
+    object-fit: cover;    /* prevents stretching */
+    border: 4px solid white; /* optional styling */ 
+}
+
+
+#skills {
+    padding: 50px;
+    background: linear-gradient(to right, #000000 0%, #2a2929 99%, #131313 100%);
+    height: 80vh;
+}
+
+.skillsContainer {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.skillCard {
+    background: linear-gradient(to right, #323232 0%, #2b2b2b 99%, #282828 100%);
+    padding: 25px;
+    border-radius: 12px;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.skillsTitle {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-top: 40px;
+}
+
+#portfolio {
+    height: 300vh;
+    text-align: center;
+    background: linear-gradient(to right, #000000 0%, #2a2929 99%, #131313 100%);
+    width: 100%;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* CARD */
+.project-card {
+    background: linear-gradient(to right, #000000 0%, #2a2929 99%, #5c5c5c 100%);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+/* IMAGE */
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* CONTENT */
+.project-content {
+    padding: 20px;
+}
+
+.project-content h3 {
+    margin: 0 0 10px;
+}
+
+.project-content p {
+    font-size: 14px;
+    color: #555;
+}
+
+.project-content a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: white;
+    background: #007bff;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+#contact {
+    height: 100vh;
+    text-align: center;
+    background: linear-gradient(to right, #000000 0%, #2a2929 99%, #131313 100%);
+    display: flex;
+    justify-content: center;
+}
+
+.socials {
+    display: flex;
+    justify-content: center;   /* centers horizontally */
+    align-items: center;       /* aligns vertically */
+    gap: 30px;                 /* space between icons */
+    padding: 20px 0;
+}
+
+.socials img {
+    width: 25px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.socials img:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+.contactInfoCard {
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    background: linear-gradient(to right, #605f5f 0%, #515151 99%, #6b6a6a 100%);
+}
+
+.containerForInfo {
+    position: static;
+    transform: translateY(60px);
+}
+
+.map {
+    position: static;
+    transform: none;
+}
+
+.contactwrap {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+
